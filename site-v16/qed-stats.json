@@ -3,8 +3,8 @@
   "subscriberCountLabel": "29 mil",
   "subscriberCountPublic": 29000,
   "subscriberCountIsRounded": true,
-  "totalViews": 22282782,
+  "totalViews": 22283115,
   "videoCount": 777,
-  "checkedAt": "2026-12-18T22:16:41.372Z",
+  "checkedAt": "2026-12-19T05:34:43.119Z",
   "source": "YouTube Data API v3 channels.list; subscriberCount arredondado pela plataforma"
 }
